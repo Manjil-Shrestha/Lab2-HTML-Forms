@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>Student Registration</title>
+
+    </head>
+    <body>
+        <header>
+            <h1>Student Information System</h1>
+            <p>Student Records and Registration</p>
+        </header>
+        <nav>
+            <a href="#table">Student Table</a>
+            <a href="#form">Registration Form</a>
+        </nav>
+        <main>
+            <section id="table">
+                <h2>Student Information Table</h2>
+                <table border="1" cellpadding="8">
+                    <caption>Student Records</caption>
+                    <thead>
+                        <tr>
+                            <th colspan="5">Student Details</th>
+                        </tr>
+                        <tr>
+                            <th>Roll No</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Program</th>
+                            <th>Semester</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>20</td>
+                            <td>Manjil Shrestha</td>
+                            <td>manjilshrestha.081@kathford.edu.np</td>
+                            <td>CSIT</td>
+                            <td>5th</td>
+                        </tr>
+                        <tr>
+                            <td>19</td>
+                            <td>Mahesh Sharma</td>
+                            <td>Mahesh.081@kathford.edu.np</td>
+                            <td>CSIT</td>
+                            <td>5th</td>
+                        </tr>
+                        <tr>
+                            <td>17</td>
+                            <td>Kiran aacharya</td>
+                            <td>Kiranaacharya.081@kathford.edu.np</td>
+                            <td>CSIT</td>
+                            <td>5th</td>
+                        </tr>
+                        <tr>
+                            <td>23</td>
+                            <td>Nirjal Poudel</td>
+                            <td>nirhalpoudel.081@kathford.edu.np</td>
+                            <td>CSIT</td>
+                            <td>5th</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </section>
+            <hr>
+            <section id="form">
+                <h2>Student Registration form</h2>
+                <form>
+                    <label for="name">Full Name</label><br>
+                    <input type="text" id="name name=name" required minlength="3">
+                    <br><br>
+
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+                    
+                    <label for="Contact">Contact Number</label><br>
+                    <input type="tel" id="Contact" name="contact" name="contact" pattern="[0-9]{10}" required>
+                    <br><br>
+
+                    <label for="dob">Date Of Birth</label><br>
+                    <input type="date" id="dob" name="dob" required>
+                    <br><br>
+
+                    <label>Gender</label><br>
+
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                    <br><br>
+
+                    <label for="program">Program</label><br>
+                    <select id="program" name="program" required>
+                        <option value="">Select Program</option>
+                        <option value="CSIT">B.Sc.CSIT</option>
+                        <option value="BIT">BIT</option>
+                        <option value="BCA">BCA</option>
+                    </select>
+                    <br><br>
+
+                    <label>Interests:</label><br>
+                <input type="checkbox" id="coding"
+                    name="interests" value="Coding">
+                <label for="coding">Coding</label><br>
+
+                <input type="checkbox" id="sports"
+                    name="interests" value="Sports">
+                <label for="sports">Sports</label><br>
+
+                <input type="checkbox" id="music"
+                    name="interests" value="Music">
+                <label for="music">Music</label><br>
+
+                <input type="checkbox" id="reading"
+                    name="interests" value="Reading">
+                <label for="reading">Reading</label>
+
+                <br><br>
+
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address"
+                    rows="4" cols="30"
+                    minlength="5" required></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+
+                <a href="#">
+                <button type="button">Home</button>
+
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
